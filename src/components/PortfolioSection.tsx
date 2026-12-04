@@ -148,6 +148,19 @@ const projects: Project[] = [
       { name: 'Tailwind', iconSrc: '/tools/TailwindCSS.png' },
     ],
   },
+  {
+    id: 11,
+    imageSrc: '/portfolioImage/telegram-nota-bot/main.png',
+    title: 'Telegram Nota Bot',
+    description: 'A Telegram bot that reads photos of receipts with Gemini Vision and saves the transactions to Google Sheets automatically. The bot checks the totals itself and asks for confirmation before saving anything.',
+    tools: [
+      { name: 'Node.js', iconSrc: '/tools/Nodejs.png' },
+      { name: 'Supabase', iconSrc: '/tools/Supabase.png' },
+      { name: 'Telegram', iconSrc: '/tools/Telegram.png' },
+      { name: 'Google Sheets', iconSrc: '/tools/Sheets.png' },
+      { name: 'Gemini', iconSrc: '/tools/Gemini.png' },
+    ],
+  },
 ];
 
 const PortfolioSection = () => {

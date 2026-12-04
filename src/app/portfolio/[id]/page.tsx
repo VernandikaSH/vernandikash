@@ -260,6 +260,33 @@ const projects = [
             { name: 'Tailwind', iconSrc: '/tools/TailwindCSS.png' },
         ],
     },
+    {
+        id: 11,
+        images: [
+            '/portfolioImage/telegram-nota-bot/main.png',
+            '/portfolioImage/telegram-nota-bot/edit.png',
+            '/portfolioImage/telegram-nota-bot/save.png',
+            '/portfolioImage/telegram-nota-bot/sheet.png',
+        ],
+        title: 'Telegram NotaBot',
+        githubUrl: 'https://github.com/VernandikaSH/telegram-nota-bot',
+        description: 'A Telegram bot that reads receipt photos with Gemini Vision, double-checks the totals in code, and saves confirmed transactions to Google Sheets.',
+        longDescription: 'Telegram Nota Bot turns a photo of a receipt into a clean spreadsheet entry in a few seconds. After a photo is sent, Gemini 2.5 Flash extracts the store name, date, items, and prices as structured JSON. The bot then recalculates the item totals, subtotal, total, and change in code instead of trusting the AI\'s arithmetic, and flags any mismatch. A summary appears in the chat with options to save, cancel, or edit the data before anything is stored. Confirmed transactions are saved to Supabase and Google Sheets, and access is limited to whitelisted Telegram users.',
+        jobdesk: [
+            'Built the receipt extraction flow with Gemini structured output (JSON schema) and data normalization',
+            'Implemented total validation in code (line items, subtotal, total, and change) with mismatch handling',
+            'Built the in-chat confirmation and edit flow with Supabase-backed sessions and Google Sheets logging',
+            'Secured the bot with a user whitelist, environment-based secrets, RLS, and formula-injection protection',
+
+        ],
+        tools: [
+        { name: 'Node.js', iconSrc: '/tools/Nodejs.png' },
+        { name: 'Supabase', iconSrc: '/tools/Supabase.png' },
+        { name: 'Telegram', iconSrc: '/tools/Telegram.png' },
+        { name: 'Google Sheets', iconSrc: '/tools/Sheets.png' },
+        { name: 'Gemini', iconSrc: '/tools/Gemini.png' },
+        ],
+    },
 ];
 
 interface ProjectPageProps {
